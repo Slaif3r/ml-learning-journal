@@ -1,0 +1,17 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Data (download the UCI CSV yourself, see README)
+data/*.csv
+
+# Experiment tracking
+mlruns/
